@@ -12,11 +12,11 @@ Use John Watrous, [*The Theory of Quantum Information*](https://cs.uwaterloo.ca/
 
 | Passage | Translate into this experiment |
 |---|---|
-| Section 2.1.2, registers and states | A register has space $`\mathbb C^d`$. Trace out all but one register of the batch $`\Omega`$ to get $`\rho`$. The product promise applies to groups. |
+| Sections 2.1.2–2.1.3, states and reductions | The register space $`\mathbb C^d`$ has complex dimension $`d`$. Trace out all but one register of the batch $`\Omega`$ to get $`\rho`$. The product promise applies to groups. |
 | Section 2.3.1, measurements | The effects are the spectral projections of an average of swaps. Summing effects above the threshold gives the decision to reject. |
-| Section 3.1, Theorem 3.4 | For equally likely states the optimal success probability is $`(1+D)/2`$, where $`D`$ is the trace distance, half the trace norm of the state difference. In the converse these states are averages of entire batches. |
+| Section 3.1, Theorem 3.4 | For equally likely states the optimal success probability is $`(1+D)/2`$, where $`D`$ is our trace distance, half the trace norm of the state difference. In the converse these states are averages of entire batches. |
 | Section 7.1.1, Proposition 7.1 | The two-register permutation exchanging the factors is $`S`$. Averaging it with the identity gives the symmetric projector $`(I+S)/2`$. |
-| Section 7.2.1, invariant measures | Averaging one pure projector $`P`$ repeated on several sites gives $`\omega_s=\mathbb E[P^{\otimes s}]`$. The same draw appears at every site in this group. |
+| Section 7.2.1, invariant measures | Averaging one pure projector $`P`$ repeated on several sites gives $`\omega_s=\mathbb E[P^{\otimes s}]`$. Here E averages over a single draw shared by all sites in the group. |
 
 ## From a sign to a joint decision
 

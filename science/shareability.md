@@ -21,10 +21,10 @@ Take any positive semidefinite operator $`H`$ on $`AB`$. Put $`R=\mathrm{Tr}_A H
 D=\lambda I+\sum_{j=1}^k R_j .
 ```
 
-The claim is immediate for $`H=0`$. Otherwise factor $`H=VV^\dagger`$ with $`V`$ mapping an auxiliary space $`F`$ into $`AB`$. Write its entries as $`V_{tu,a}=M_a(t,u)`$, where $`t`$ indexes $`A`$ and $`u`$ indexes $`B`$. Thus
+The claim is immediate for $`H=0`$. Otherwise factor $`H=VV^\dagger`$ with $`V`$ mapping an auxiliary space $`F`$ into $`AB`$. Write its entries as $`V_{tu,a}=M_a(t,u)`$, where $`t`$ indexes $`A`$ and $`u`$ indexes $`B`$. A superscript star on a scalar denotes complex conjugation. Thus
 
 ```math
-R_{uv}=\sum_{t,a} M_a(t,u)\overline{M_a(t,v)} .
+R_{uv}=\sum_{t,a} M_a(t,u)M_a(t,v)^{*} .
 ```
 
 Let $`V_i`$ act by $`V`$ from $`F`$ to $`A B_i`$, carrying the other $`B`$ factors through unchanged. Assemble these maps into a row $`W=[V_1\ \cdots\ V_k]`$. Its domain is the direct sum of their domains and $`WW^\dagger=\sum_i H_i`$.
@@ -49,12 +49,12 @@ To see this, index the untouched factors outside $`B_i,B_j`$ jointly by $`s`$. W
 
 ```math
 \begin{aligned}
-X_{tacs}&=\sum_v\overline{x_{avs}}M_c(t,v),\\
-Y_{tacs}&=\sum_u\overline{y_{cus}}M_a(t,u).
+X_{tacs}&=\sum_vx_{avs}^{*}M_c(t,v),\\
+Y_{tacs}&=\sum_uy_{cus}^{*}M_a(t,u).
 \end{aligned}
 ```
 
-Expanding the inner product gives $`\sum_{t,a,c,s}X_{tacs}\overline{Y_{tacs}}`$. The formula for $`R`$ gives $`\sum|X|^2=\langle x,R_j x\rangle`$ and $`\sum|Y|^2=\langle y,R_i y\rangle`$. Cauchy–Schwarz proves the claim. In the quadratic form of the Gram matrix, the two cross terms for this unordered pair therefore cost at most
+Expanding the inner product gives $`\sum_{t,a,c,s}X_{tacs}Y_{tacs}^{*}`$. The formula for $`R`$ gives $`\sum|X|^2=\langle x,R_j x\rangle`$ and $`\sum|Y|^2=\langle y,R_i y\rangle`$. Cauchy–Schwarz proves the claim. In the quadratic form of the Gram matrix, the two cross terms for this unordered pair therefore cost at most
 
 ```math
 \langle x,R_j x\rangle+\langle y,R_i y\rangle .

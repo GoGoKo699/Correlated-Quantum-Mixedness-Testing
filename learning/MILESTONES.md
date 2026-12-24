@@ -12,7 +12,7 @@ The Watrous pointers give background. Each linked project section gives the argu
 
 Obtain the state of one register by tracing out its companions. Equal reduced states leave the joint state undetermined. This identifies the object the laboratory wants to test.
 
-Starting point · Watrous §2.1.2 · [Inputs and hypotheses](../science/model.md#inputs-and-hypotheses)
+Starting point · Watrous §§2.1.2–2.1.3 · [Inputs and hypotheses](../science/model.md#inputs-and-hypotheses)
 
 ### M02 Where does independence enter?
 

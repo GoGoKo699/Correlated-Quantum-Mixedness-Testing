@@ -44,7 +44,9 @@ Use an extra word $`h`$, initially zero. To exchange it with word $`i`$, regard 
 
 This conjugates the middle exchange into the flagged transposition $`T_i=(h,i)`$. On the disabled branch the two routing permutations cancel. The tree uses $`N_s-1`$ controlled word swaps in each direction. Reusing an address bit as a control can be done serially.
 
-For a valid pair, apply $`T_i T_j T_i`$. This exchanges the two distinct physical sites and restores $`h`$. In the split case the two indices refer to different lists, even if their numerical values agree. Compute the flag reversibly from validity and the external control bit for a controlled selection. Binary comparisons and conjunctions take $`O(\log n)`$ gates and scratch bits by a carry chain, which is then reversed to clear the scratch. Since $`N_s\lt 2s`$, this costs $`O(nw)`$ gates per controlled selection and works coherently on superpositions. Every address has a specified action, and all extra words return to zero.
+For a valid pair, apply $`T_i T_j T_i`$. This exchanges the two distinct physical sites and restores $`h`$. In the split case the two indices refer to different lists, even if their numerical values agree. Compute the flag reversibly from validity and the external control bit for a controlled selection. Binary comparisons and conjunctions take $`O(\log n)`$ gates and scratch bits by a carry chain, which is then reversed to clear the scratch.
+
+Since $`N_s\lt 2s`$, the circuit uses $`O(nw)`$ gates per controlled selection and works coherently on superpositions. Every address has a specified action, and all extra words return to zero.
 
 ## Why a phase gives the right distribution
 
