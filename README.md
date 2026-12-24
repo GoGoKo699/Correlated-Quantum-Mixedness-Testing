@@ -18,7 +18,7 @@ For example, at dimension 256 and group cap 16 the two terms in the split formul
 
 ## Why the split matters
 
-A Bell pair has maximally mixed qubits, yet swapping its two halves gives the outcome $`+1`$ with certainty. Swapping qubits from **independent** pairs has expectation $`1/2`$. The split tells the receiver which comparisons always have the second interpretation.
+The symmetric Bell pair $`\lvert\Phi^+\rangle`$ has maximally mixed qubits, yet swapping its two halves gives the outcome $`+1`$ with certainty. Swapping qubits from **independent** pairs has expectation $`1/2`$. The split tells the receiver which comparisons always have the second interpretation.
 
 1. With the split, measure the average SWAP across the two sides. A [bound on shared pair purity](science/shareability.md) controls the fluctuations even when individual pairs are entangled.
 2. Without the split, measure the average over all distinct pairs. Same-group comparisons can bias it. The [lower bound](science/hidden-lower.md) shows why even an unrestricted measurement must pay for the missing record. A mixture of independent alternatives can closely resemble a mixture of legal, separable null batches.

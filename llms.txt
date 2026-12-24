@@ -1,0 +1,13 @@
+# Correlated quantum mixedness testing
+
+The target is the common marginal of a single batch. Every position has the same reduced state. Groups have at most b sites and are independent across groups. Inside a group arbitrary entanglement is allowed. The loss of preparation records changes which swaps are known to compare independent sites.
+
+- [Start here](README.md) for the two sample laws, the crossover and scope.
+- [Physical example and proof route](science/README.md) for four qubits and the value of a trusted division.
+- [Study guide](learning/README.md) translates Watrous into the experiment. [Thirty milestones](learning/MILESTONES.md) gives the dependency order.
+- [Canonical sample theorem](science/model.md#sample-theorem) sets half trace distance, both errors, the equal-marginal promise and the three records. Count registers, including repetitions.
+- [Full labels or a trusted balanced split](science/split.md) proves matching rates using [the shared-pair inequality](science/shareability.md). A random partition of sites need not be trusted.
+- [No group labels](science/hidden-upper.md) controls bias as well as fluctuations. [Converse](science/hidden-lower.md) compares priors over legal fixed instances. The alternatives can be independent copies even when the null permits separable correlations.
+- [Implementation](science/circuit.md) covers joint spectral readout with all-to-all gates and ideal rotations. Distinguish a spectral outcome of the average operator from a sign on one random pair.
+- [Dependencies and scope](references/RELATED_WORK.md) and [bibliography](references/references.bib) identify the imported results.
+- [Reproduction](verification/README.md) explains how to run verification/check.py. The finite examples check mechanisms. Use the proofs for the uniform bounds.

@@ -150,7 +150,7 @@ Here the numerator in the first line projects onto the symmetric subspace, whose
 
 If $`k\le d/2`$, the span of the sampled vectors has dimension at most $`k`$. Measuring its projector gives a probability gap of at least $`(1-k/d)/2\ge 1/4`$ between $`\rho`$ and $`u`$.
 
-For $`k\gt d/2`$ put $`Y_i=P_i-u`$, $`X=k^{-1}\sum_iY_i`$ and $`V=\mathrm{Tr}(X^2)`$. Then
+For $`k\gt d/2`$ put $`Y_i=P_i-u`$, $`X=k^{-1}\sum_{i} Y_i`$ and $`V=\mathrm{Tr}(X^2)`$. Then
 
 ```math
 \begin{aligned}
@@ -160,7 +160,7 @@ For $`k\gt d/2`$ put $`Y_i=P_i-u`$, $`X=k^{-1}\sum_iY_i`$ and $`V=\mathrm{Tr}(X^
 \end{aligned}
 ```
 
-In fact $`\mathrm{Tr}(Y_i^2)=1-1/d`$ deterministically. The random part of $`k^2 V`$ is twice the sum over unordered pairs of $`\mathrm{Tr}(P_iP_j)-1/d`$. Distinct pairs are uncorrelated by conditioning on a shared index if present. The second moment of $`\mathrm{Tr}(P_iP_j)`$ for independent draws is $`2/[d(d+1)]`$ by the Haar identity with $`t=2`$. Chebyshev's inequality at half the mean yields
+In fact $`\mathrm{Tr}(Y_i^2)=1-1/d`$ deterministically. The random part of $`k^2 V`$ is twice the sum over unordered pairs of $`\mathrm{Tr}(P_{i} P_{j})-1/d`$. Distinct pairs are uncorrelated by conditioning on a shared index if present. The second moment of $`\mathrm{Tr}(P_{i} P_{j})`$ for independent draws is $`2/[d(d+1)]`$ by the Haar identity with $`t=2`$. Chebyshev's inequality at half the mean yields
 
 ```math
 \Pr[V\lt 1/(4k)]\le \frac{8}{d^2-1}.
