@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: 'adc75333cf368cea0e9049b00830b332ccbbc1b7'
+      CAPTURE_REVISION: '8b1b39aac5cc7dffbebf2d418921da617d86c205'
       PROOF_PAGE: 'science/shareability.md'
     steps:
       - name: Check out validation helper source
