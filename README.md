@@ -6,7 +6,7 @@ The source supplies $`n`$ registers of dimension $`d`$ with the same marginal $`
 
 ## How many registers are needed?
 
-Test $`\rho=I/d`$ against half trace distance at least $`\varepsilon`$ from $`I/d`$, with each error at most one third. For $`d\ge2`$ and $`0\lt\varepsilon\le1/10`$, the [sample theorem](science/model.md#sample-theorem) gives matching bounds up to absolute factors.
+Test $`\rho=I/d`$ against trace distance at least $`\varepsilon`$ from $`I/d`$, with each error at most one third. Trace distance is half the trace norm of the difference. For $`d\ge2`$ and $`0\lt\varepsilon\le1/10`$, the [sample theorem](science/model.md#sample-theorem) gives matching bounds up to absolute factors.
 
 | Available record | Worst-case registers |
 |---|---:|
