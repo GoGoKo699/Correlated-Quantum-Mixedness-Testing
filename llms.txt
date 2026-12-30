@@ -11,3 +11,8 @@ The target is the common marginal of a single batch. Every position has the same
 - [Implementation](science/circuit.md) covers joint spectral readout with all-to-all gates and ideal rotations. Distinguish a spectral outcome of the average operator from a sign on one random pair.
 - [Dependencies and scope](references/RELATED_WORK.md) and [bibliography](references/references.bib) identify the imported results.
 - [Reproduction](verification/README.md) explains how to run verification/check.py. The finite examples check mechanisms. Use the proofs for the uniform bounds.
+
+## A split with a bounded number of crossing registers
+
+- [Model and proof](science/extension.md) — With at most αn registers in crossing groups, the required sample count is Θ((d+b√d+αbd)/ε²) when α ≥ 20ε, with the same upper bound for all α.
+- [Finite check](verification/check_extension.py)
