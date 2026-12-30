@@ -4,6 +4,12 @@
 
 The source supplies $`n`$ registers of dimension $`d`$ with the same marginal $`\rho`$. Groups of at most $`b`$ registers are independent of each other. Within a group the registers can be arbitrarily correlated, including entangled. The receiver may measure the entire batch together.
 
+## If some groups cross the split
+
+Keep a balanced split, and let at most a fraction α of all registers belong to groups touching both sides. The crossing groups are hidden. For **α at least 20ε**, the sample cost has order **(d + b√d + αbd)/ε²**. The same upper bound holds at every smaller α. At α = 0 the trusted-split theorem applies.
+
+The [crossing-group proof](science/extension.md) bounds the fluctuation of the same cross-side SWAP measurement and constructs legal nulls with a hard contamination cap. The [finite check](verification/check_extension.py) tests the group coloring argument and the cap correction.
+
 ## How many registers are needed?
 
 Test $`\rho=I/d`$ against trace distance at least $`\varepsilon`$ from $`I/d`$, with each error at most one third. Trace distance is half the trace norm of the difference. For $`d\ge2`$ and $`0\lt\varepsilon\le1/10`$, the [sample theorem](science/model.md#sample-theorem) gives matching bounds up to absolute factors.
@@ -24,7 +30,7 @@ The symmetric Bell pair $`\lvert\Phi^+\rangle`$ has maximally mixed qubits, yet 
 2. Without the split, measure the average over all distinct pairs. Same-group comparisons can bias it. The [lower bound](science/hidden-lower.md) shows why even an unrestricted measurement must pay for the missing record. A mixture of independent alternatives can closely resemble a mixture of legal, separable null batches.
 3. The [readout circuit](science/circuit.md) measures one approximate eigenvalue of the average. It uses $`O(nd\log d/\varepsilon^2)`$ gates and $`O(n\log d)`$ qubits at the sufficient sample sizes with all-to-all wiring and ideal rotations. It needs no preparation oracle.
 
-The guarantees require equal one-site marginals and independence between groups. Arbitrary correlated streams and incorrect split labels are outside the model.
+The guarantees require equal one-site marginals and independence between groups. The [crossing-group analysis](science/extension.md) covers a specified contamination cap. Arbitrary correlated streams remain outside the model.
 
 ## Reading and reproduction
 

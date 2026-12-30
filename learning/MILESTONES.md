@@ -189,3 +189,9 @@ Builds on M07, M28 · Watrous §2.3.1 · [Finite phase estimation](../science/ci
 Compare both matching laws through the crossover at the square root of dimension. Separate register savings from circuit cost, record compression and verification of the source promise. This explains when keeping only a trusted division preserves all the sample savings of full labels.
 
 Builds on M19, M21, M27, M29 · Watrous §3.1 · [What the price measures](../science/README.md#what-the-price-measures)
+
+## Apply the final milestone
+
+Take eight sites and put sites 0 and 4 in one group across a four-four split. Average the red-left and blue-right mask over group colors and compare with independent site coloring. Trace how replacing a quarter of the active-label probability by a general weight changes both the marginal gap and the cap correction.
+
+[Compare with the derivation](../science/extension.md) · [Reproduce a finite case](../verification/check_extension.py)

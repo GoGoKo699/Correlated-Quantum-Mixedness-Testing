@@ -39,3 +39,7 @@ The split removes bias in every row. The different variances show why unbiasedne
 The ratio of the two sample scales is $`b\sqrt d/(\sqrt d+b)`$, up to absolute factors. Thus the penalty grows like the smaller of $`b`$ and $`\sqrt d`$. The split protects the independent-copy rate through group sizes of order $`\sqrt d`$. Beyond that scale, even known labels cannot make repeated classical data informative at the rate of fresh specimens.
 
 This comparison concerns the worst case over group states. A device with known noise or additional calibration could be easier to test. The one-bit tag is a sufficient record. The theorem does not minimize the number of classical bits needed to describe a useful division.
+
+## [A split with a bounded number of crossing registers](extension.md)
+
+With at most αn registers in crossing groups, the required sample count is Θ((d+b√d+αbd)/ε²) when α ≥ 20ε, with the same upper bound for all α.
